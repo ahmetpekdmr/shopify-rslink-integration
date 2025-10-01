@@ -1,0 +1,14 @@
+{
+  "name": "shopify-rslink-sync",
+  "version": "1.0.0",
+  "description": "Shopify and RsLink integration scripts.",
+  "main": "sync.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@shopify/shopify-api": "^10.0.0",
+    "axios": "^1.6.8",
+    "xml2js": "^0.6.2"
+  }
+}

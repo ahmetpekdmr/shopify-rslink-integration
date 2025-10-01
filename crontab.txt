@@ -1,0 +1,8 @@
+# CRON JOB SCHEDULE: (m h dom mon dow command)
+#
+# Job 1: Daily Product Sync (RsLink -> Shopify) - Runs every day at 2:00 AM UTC
+0 2 * * * /usr/local/bin/node /app/sync.js >> /var/log/sync.log 2>&1
+
+# Job 2: 5-Minute Sale Check (Shopify -> RsLink) - Runs every 5 minutes
+*/5 * * * * /usr/local/bin/node /app/stock_check.js >> /var/log/check.log 2>&1
+

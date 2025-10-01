@@ -1,0 +1,13 @@
+# Dependency folder
+node_modules/
+
+# Docker build cache
+.dockerignore
+
+# Temporary files
+last_check_timestamp.txt
+*.log
+
+# Sensitive Config Files (If you use a file like config.js for local testing)
+config.js
+.env
